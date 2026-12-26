@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en"><head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260924-05-f84ad47","C":{"Abril Fatface":"YACgEZbkUVE,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo":"YACgEZulLoA,0","Arial Narrow":"YAGyDvJ_4Ts,0","Arial Rounded MT Bold":"YAFcfoaHu-s,0","Arial":"YAGyDvJ_4Ts,0","Avenir Next":"YAFcfmNq6UY,0","Baloo 2":"YADK30bC6HQ,0","Bebas Neue":"YACgESME5ew,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Broken Glyph":"YADZ-exUkv0,0","Canva Sans":"YAFdJjTk5UU,1","Caveat":"YALBs2ploWQ,0","Comic Sans MS":"YAFcfvtOAUY,1","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","Courier Prime":"YAD1aFjegN8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAFdJpU7Kkk,0","Georgia":"YAGzXkO0pEM,0","Ghost Mono":"YAHQutsX00Q,0","Hanken Grotesk":"YAFcfhwp99E,0","Helvetica Neue":"YAFcf6CtJfI,0","Helvetica":"YAFcf6CtJfI,0","IBM Plex Mono":"YAFdJkmvhGI,0","Impact":"YAFcfnjI7Vk,0","Instrument Serif":"YAHFeOnZNEk,0","Inter":"YAFdJvSyp_k,3","Iowan Old Style":"YAGNIFa8j9o,0","Jacques Francois":"YADK3zbC6RM,0","JetBrains Mono":"YAFdJksXcAk,0","Josefin Sans":"YAFdJjvw9Ps,0","Lato":"YAFdJuFCnaw,0","Libre Baskerville":"YACgEUFdPdA,0","Lobster":"YAD8SnSjSFI,0","Lora":"YACgEXvxf8Q,0","Merriweather":"YACgEXvHxxs,0","Montserrat":"YAFdtQi73Xs,0","Nunito":"YAFdJoNRMmU,1","Oleo Script":"YACgEQQ14jI,0","Oswald":"YACgEQY10lw,0","Pacifico":"YADLjORQ1u4,0","Phantom Sans":"YAFdJvgJ5TU,0","Playfair Display":"YAFdJhem5V8,1","Plus Jakarta Sans":"YAGvf3_u0_Q,0","Poppins":"YAFdJjbTu24,1","Press Start 2P":"YAFyGr-8pmQ,0","Quicksand":"YAFdJpYtCxE,1","Raleway":"YAFdJhmxbVQ,1","Roboto Slab":"YAFdJswIKAg,0","Rockwell":"YAFcfyVZnN0,0","Rye":"YACgEdQP21k,0","Segoe UI":"YAHNdRD1Klw,0","Source Sans 3":"YAG4lO1Mj10,0","Source Serif 4":"YACgEfdj394,0","Space Grotesk":"YADZ-dYEmhg,0","Space Mono":"YADW1-vpsoc,0","Times New Roman":"YAGzXW3gftg,0","Times":"YAGzXW3gftg,0","Trebuchet MS":"YAFcfrglpVA,0","UV Display":"YAEdVfSSpYo,0","UV Sans":"YAFdJvgJ5TU,0","Ubuntu":"YACgERDU--Q,0","Verdana":"YAGzXTctYtQ,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0","ui-monospace":"YAD1aFjegN8,0","ui-sans-serif":"YACkoD1yZN0,0"}}');</script><script src="/_sdk/83d6dfdadcd4750a.telemetry_sdk.js" integrity="sha512-XS4Dvzp6vbagZS9vFErihvr8aO3S0tH78KWUefn06fmL4WYqryBtZj/IOLITYj7dFA4gPVvPg1W/JB1DK3uLNQ=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-Powered IoT Smart Cart</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --ink:#30243a;--muted:#756d79;--paper:#fffdf9;--cream:#fff6d9;
+      --yellow:#f8bf36;--yellow-deep:#da9500;--pink:#eb4f83;--pink-deep:#c82e65;
+      --pink-pale:#fff0f5;--line:#f0e4d0;--success:#17805c;--danger:#d63e5f;
+      --night:#35213d;--night-2:#4a2e50;
+    }
+    *{box-sizing:border-box}
+    html{background:var(--paper)}
+    body{margin:0;width:100%;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+    button,input,select{font:inherit}button{cursor:pointer}
+    button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f6a9c1;outline-offset:3px}
+    .app-shell{width:100%;min-height:calc(100 * min(var(--vh,1vh),1vh));display:flex;background:radial-gradient(circle at 88% 0,#fff0f5 0,transparent 25%),var(--paper)}
+    .sidebar{width:270px;flex:none;background:linear-gradient(165deg,var(--night),#25162d);color:#fff;padding:22px 14px 15px;display:flex;flex-direction:column;transition:.25s;z-index:30}
+    .sidebar.is-collapsed{width:80px}.sidebar.is-collapsed .brand-copy,.sidebar.is-collapsed .nav-label,.sidebar.is-collapsed .sidebar-bottom,.sidebar.is-collapsed .sidebar-image-card{display:none}
+    .brand{display:flex;align-items:center;gap:12px;padding:6px 9px 22px}.brand-mark{width:40px;height:40px;flex:none;border-radius:13px;display:grid;place-items:center;color:#45252f;background:linear-gradient(135deg,#ffe78c,var(--yellow));box-shadow:0 10px 24px #0004}.brand-mark svg{width:20px}.brand-name{font-weight:700;letter-spacing:-.04em}.brand-sub{font:700 9px "Space Mono",monospace;color:#ffdbe6;letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
+    .nav-list{display:grid;gap:4px}.nav-item{border:0;background:transparent;color:#f8dce6;padding:11px 12px;border-radius:11px;width:100%;display:flex;gap:13px;align-items:center;text-align:left;transition:.2s}.nav-item:hover{background:#5d3b60;color:#fff}.nav-item.active{background:#fff7d7;color:#a32156;font-weight:700;box-shadow:0 8px 20px #0003}.nav-item svg{width:18px;height:18px;flex:none}
+    .sidebar-image-card{margin-top:auto;border-radius:15px;overflow:hidden;background:#fff6d9;border:1px solid #ffffff25;box-shadow:0 12px 28px #0003}.sidebar-image-card img{display:block;width:100%;height:118px;object-fit:cover}.sidebar-caption{padding:9px 11px;color:#51334b;font:italic 600 12px Georgia,serif;line-height:1.35}
+    .sidebar-bottom{border-top:1px solid #ffffff2d;margin:14px 7px 0;padding:12px 2px 0;color:#edc8d7;font-size:11px;line-height:1.5}
+    .main-area{min-width:0;flex:1}.topbar{min-height:70px;padding:13px clamp(16px,3vw,38px);display:flex;gap:14px;align-items:center;background:#fffdfb;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.top-title{font:700 11px "Space Mono",monospace;color:#a24a69;letter-spacing:.1em;text-transform:uppercase;margin-right:auto}.top-status{display:flex;flex-wrap:wrap;gap:8px}.status-chip{display:inline-flex;align-items:center;gap:7px;border-radius:99px;padding:7px 10px;background:#fff5d8;color:#775200;font-size:12px;font-weight:700}.status-dot{width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 0 4px #f8bf3650}.mobile-menu{display:none}.icon-btn,.mobile-menu{border:1px solid #f1d6de;background:#fff6f8;color:#bb3c68;border-radius:9px;padding:8px;display:grid;place-items:center}.icon-btn:hover,.mobile-menu:hover{background:#ffe5ee}
+    .content{max-width:1500px;margin:auto;padding:clamp(18px,3vw,38px)}.view{display:none;animation:rise .32s ease both}.view.active{display:block}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    .page-heading{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:23px}.page-heading h1{font-size:clamp(26px,3vw,35px);letter-spacing:-.055em;margin:3px 0 0}.page-heading p{margin:8px 0 0;color:var(--muted)}.tech-label{font:700 10px "Space Mono",monospace;color:#cf3b70;text-transform:uppercase;letter-spacing:.14em}
+    .card{background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:0 10px 32px #5c34480c}.grid-kpi{display:grid;grid-template-columns:repeat(6,minmax(125px,1fr));gap:14px}.kpi{padding:17px;min-height:123px;position:relative;overflow:hidden}.kpi:after{content:"";position:absolute;width:72px;height:72px;right:-26px;bottom:-30px;border-radius:50%;background:#fff1b9}.kpi-icon,.tele-icon{width:33px;height:33px;border-radius:10px;display:grid;place-items:center;color:#a7275e;background:#fff0f5;margin-bottom:15px}.kpi-icon svg,.tele-icon svg{width:17px}.kpi-label,.telemetry-card span{display:block;font-size:12px;color:var(--muted);font-weight:600}.kpi-value{font-size:23px;font-weight:700;letter-spacing:-.05em;margin-top:3px}.kpi-mini{font-size:11px;color:var(--success);font-weight:700;margin-top:6px}
+    .dashboard-grid,.telemetry-main,.cart-layout,.checkout-layout,.chat-shell{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;margin-top:18px;align-items:start}.panel{padding:20px}.panel-title{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}.panel-title h2,.summary-card h2{font-size:18px;margin:0;letter-spacing:-.03em}.notification{display:flex;gap:11px;padding:11px 0;border-bottom:1px solid #f7ebdf}.notification:last-child{border:0}.notify-icon{width:31px;height:31px;flex:none;display:grid;place-items:center;border-radius:9px;background:#fff0f5;color:var(--pink)}.notify-icon.warn{background:#fff2cf;color:#b17800}.notification strong{font-size:13px;display:block}.notification small{color:var(--muted);font-size:11px}
+    .meter-row{margin:14px 0}.meter-top{display:flex;justify-content:space-between;font-size:13px;font-weight:600}.meter-track{height:8px;background:#f7ebde;border-radius:99px;overflow:hidden;margin-top:8px}.meter-fill{height:100%;background:linear-gradient(90deg,var(--yellow),var(--pink));border-radius:inherit;transition:width .4s}.sensor-summary{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.mini-sensor{padding:14px;border:1px solid #f3dfc9;border-radius:12px;background:#fffdf9}.mini-sensor span{display:block;font-size:11px;color:var(--muted);margin-bottom:7px}.mini-sensor b{font-size:16px}
+    .btn{border:0;border-radius:10px;padding:10px 14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:13px;font-weight:700;transition:.2s}.btn-primary{background:var(--pink);color:#fff;box-shadow:0 9px 20px #e94e8238}.btn-primary:hover{background:var(--pink-deep);transform:translateY(-1px)}.btn-secondary{color:#8d5a00;background:#fff1bb}.btn-secondary:hover{background:#ffe69a}.btn-danger{color:#ba2c55;background:#fff0f5}.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+    .toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}.field{width:100%;padding:10px 12px;border:1px solid #eed7cb;border-radius:10px;color:var(--ink);background:#fff}.field:focus{border-color:var(--pink)}.search-wrap{flex:1;min-width:180px;position:relative}.search-wrap svg,.navigation-search-input svg{position:absolute;left:12px;top:11px;width:17px;color:#b86a87}.search-wrap .field,.navigation-search-input .field{padding-left:38px}.select{min-width:165px}.product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.product-card{padding:16px;min-height:224px;display:flex;flex-direction:column}.product-visual{height:68px;border-radius:12px;display:grid;place-items:center;font-size:31px;background:linear-gradient(135deg,#fff7d8,#fff0f5);margin-bottom:14px}.product-category{font:700 10px "Space Mono",monospace;color:#bd3a69;text-transform:uppercase}.product-card h3{font-size:16px;margin:7px 0 4px}.product-stock{color:var(--muted);font-size:12px}.product-foot{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;gap:9px}.price{font-size:17px;font-weight:700}
+    .cart-row{display:grid;grid-template-columns:1.7fr .75fr .9fr auto;gap:12px;align-items:center;padding:15px 19px;border-bottom:1px solid #f6e9df}.cart-product{display:flex;align-items:center;gap:11px}.cart-emoji{width:39px;height:39px;display:grid;place-items:center;border-radius:10px;font-size:20px;background:#fff3d0}.cart-product b{display:block;font-size:14px}.cart-product small{color:var(--muted);font-size:12px}.quantity{display:inline-flex;border:1px solid #f0dbd1;border-radius:9px;overflow:hidden;align-items:center}.quantity button{border:0;background:#fff8fa;color:#c33a69;width:28px;height:30px;font-size:17px}.quantity span{min-width:30px;text-align:center;font-size:13px;font-weight:700}.summary-card{padding:20px;position:sticky;top:92px}.summary-line{display:flex;justify-content:space-between;gap:8px;margin:12px 0;color:var(--muted);font-size:13px}.summary-total{padding-top:15px;margin-top:15px;border-top:1px solid #f0dfd1;color:var(--ink);font-size:18px;font-weight:700}.summary-card .btn{width:100%;margin-top:17px}.empty-state{text-align:center;padding:45px 16px;color:var(--muted)}.empty-state svg{width:47px;height:47px;color:#efadbf}
+    .telemetry-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.telemetry-card{padding:18px}.telemetry-card b{display:block;font-size:21px;letter-spacing:-.04em;margin-top:4px}.distance-display{min-height:163px;padding:22px;border-radius:14px;display:flex;align-items:end;gap:10px;color:#482335;background:linear-gradient(135deg,#ffe077,#f7b5cd)}.distance-display b{font-size:54px;line-height:.9;letter-spacing:-.08em}.distance-display span{font-size:14px;padding-bottom:5px}.log-list{max-height:215px;overflow:auto}.log-line{font:11px "Space Mono",monospace;color:#775e70;padding:9px 0;border-bottom:1px solid #f7e9df}
+    .chat-head{padding:17px 20px;display:flex;align-items:center;gap:10px;color:#fff;background:linear-gradient(115deg,#b82f65,#ec6390)}.chat-head small{color:#ffe5ee;font-size:11px;display:block;margin-top:2px}.chat-card{padding:0;overflow:hidden}.chat-messages{height:370px;overflow:auto;padding:19px;background:#fffdfa;display:flex;flex-direction:column;gap:13px}.message{max-width:80%;padding:11px 13px;border-radius:13px;font-size:13px;line-height:1.5}.message.ai{align-self:flex-start;color:#6c304b;background:#fff0f5;border-bottom-left-radius:3px}.message.user{align-self:flex-end;color:#fff;background:var(--pink);border-bottom-right-radius:3px}.chat-form{padding:13px;border-top:1px solid #f0dfd1;display:flex;gap:10px}.chat-form .field{flex:1}.prompt-chip,.destination-chip{width:100%;border:1px solid #efd5de;background:#fff;color:#a83c63;border-radius:9px;text-align:left;padding:10px;font-size:12px;margin-bottom:9px}.prompt-chip:hover,.destination-chip:hover{background:#fff0f5}.navigation-search{margin-top:0}.navigation-search-form{display:flex;gap:10px}.navigation-search-input{position:relative;flex:1}.navigation-search-actions{display:flex;gap:8px}.navigation-suggestions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.destination-chip{width:auto;margin:0}.recent-destinations{margin-top:10px;font-size:11px;color:var(--muted)}.route-area{min-height:315px;position:relative;overflow:hidden;background:linear-gradient(180deg,#fffaf0,#fff1f5)}.route-grid{position:absolute;inset:0;background-image:linear-gradient(#f5d9d750 1px,transparent 1px),linear-gradient(90deg,#f5d9d750 1px,transparent 1px);background-size:32px 32px}.route-line{position:absolute;width:66%;height:50%;left:16%;top:24%;border-left:5px dashed var(--pink);border-bottom:5px dashed var(--pink);border-radius:0 0 0 30px}.map-node{position:absolute;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 5px 14px #6d203844}.node-start{left:13%;top:21%;background:var(--success)}.node-end{right:14%;bottom:19%;background:var(--pink)}.node-cart{left:48%;top:47%;background:#c98800;transition:.4s}.node-obstacle{right:28%;top:24%;background:#d75739;display:none}.node-obstacle.show{display:grid}.route-details{margin-top:16px;padding-top:15px;border-top:1px solid #f1dfd5}.route-details strong{font-size:14px}.route-details span{display:block;color:var(--muted);font-size:12px;line-height:1.55;margin-top:5px}.route-alert{margin-top:12px;padding:10px 12px;border-radius:9px;background:#fff1cb;color:#916000;font-size:12px}
+    .about-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.about-card{padding:21px}.about-card h2{font-size:17px;margin:0 0 10px}.about-card p,.about-card li{color:var(--muted);font-size:13px;line-height:1.65}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.form-group label{display:block;margin-bottom:6px;color:#75445a;font-size:12px;font-weight:700}.form-group.full{grid-column:1/-1}.validation{color:var(--danger);font-size:12px;min-height:16px;margin-top:5px}.checkout-success{display:none;text-align:center;padding:50px 15px}.checkout-success.show{display:block}.success-mark{width:65px;height:65px;border-radius:50%;margin:0 auto 15px;display:grid;place-items:center;background:#fff1c6;color:#a46d00}
+    .toast-stack{position:fixed;right:18px;bottom:18px;width:min(350px,calc(100% - 36px));display:grid;gap:10px;z-index:70}.toast{background:#fff;border:1px solid #f1d9dc;border-left:4px solid var(--pink);border-radius:11px;padding:12px;display:flex;gap:10px;box-shadow:0 12px 35px #6d334530;animation:rise .25s ease}.toast.warn{border-left-color:#d89000}.toast.danger{border-left-color:var(--danger)}.toast.success{border-left-color:var(--success)}.toast p{margin:0;flex:1;font-size:12px;color:#73566a}.toast strong{display:block;color:var(--ink);margin-bottom:2px}.sidebar-backdrop{display:none}
+    @media(max-width:1100px){.grid-kpi{grid-template-columns:repeat(3,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}.telemetry-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:800px){.sidebar{position:fixed;inset:0 auto 0 0;transform:translateX(-105%);box-shadow:12px 0 35px #30182f44}.sidebar.open{transform:translateX(0)}.sidebar.is-collapsed{width:270px}.sidebar.is-collapsed .brand-copy,.sidebar.is-collapsed .nav-label,.sidebar.is-collapsed .sidebar-bottom,.sidebar.is-collapsed .sidebar-image-card{display:block}.sidebar-backdrop.show{display:block;position:fixed;inset:0;background:#3c203866;z-index:25}.mobile-menu{display:grid}.dashboard-grid,.telemetry-main,.cart-layout,.checkout-layout,.chat-shell{grid-template-columns:1fr}.summary-card{position:static}.top-title{display:none}.cart-row{grid-template-columns:1fr auto}.cart-row .cart-price{grid-column:1}.cart-row .quantity{grid-column:2;grid-row:1}.cart-row .remove{grid-column:2;grid-row:2}.about-grid{grid-template-columns:1fr}}
+    @media(max-width:520px){.content{padding:19px 14px}.grid-kpi{grid-template-columns:repeat(2,1fr);gap:10px}.kpi{min-height:112px;padding:14px}.product-grid{grid-template-columns:1fr}.telemetry-grid{grid-template-columns:1fr 1fr}.page-heading{align-items:start;flex-direction:column;margin-bottom:18px}.form-grid{grid-template-columns:1fr}.form-group.full{grid-column:auto}.navigation-search-form{flex-direction:column}.topbar{padding:12px 14px}.top-status .status-chip:last-child{display:none}}
+  </style>
+  <script src="https://cdn.tailwindcss.com/3.4.17" type="text/javascript"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js" type="text/javascript"></script>
+  <script src="/_sdk/8de366929c5f3b48.data_sdk.js" type="text/javascript" integrity="sha512-TyQ8k8cZj66xe/aENmn6RyZpdOFZXbAo5+KBG3PeFM+Q4qMTHU8xAqmq4ADClNfPrstgQYV6OzZHwLTnElzB2g=="></script>
+  <script src="/_sdk/c90249f316bbe621.editing_sdk.js" type="text/javascript" integrity="sha512-cd4ICwG+3hl1AqLrCysr9GopLZ+2Cyjo2KMofj11Ys31LqLmkNEJhOQqYCwg6Nakgg+jlZ2JIdhM6PxWUR0zsg=="></script>
+  <script src="/_sdk/765e1fea0cec97ce.resizing_sdk.js" type="text/javascript" integrity="sha512-IRTJnqww0+HQ5V/LlWEQrlD5SrYHaVvaeVoNe8HYQXoaguzUGheSd9+n9s6WOgaTcEH0g37DuINHZ9aqfzWjlw=="></script>
+ </head>
+ <body data-template-id="__page-root" style="background: rgb(255, 253, 249);">
+  <div class="app-shell">
+   <aside class="sidebar" id="sidebar" aria-label="Application navigation">
+    <div class="brand">
+     <div class="brand-mark">
+      <i data-lucide="shopping-cart"></i>
+     </div>
+     <div class="brand-copy">
+      <div data-template-id="brand-name" class="canva-text brand-name" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">NAVI GENIE</div>
+      <div data-template-id="brand-subtitle" class="canva-text brand-sub" style="color: rgb(255, 219, 230); font-weight: 700; font-style: normal; font-size: 16px;">Smart retail intelligence</div>
+     </div>
+    </div>
+    <nav class="nav-list"><button class="nav-item active" data-view="dashboard"><i data-lucide="layout-dashboard"></i><span data-template-id="nav-dashboard" class="canva-text nav-label" style="color: rgb(248, 220, 230); font-weight: 500; font-style: normal; font-size: 16px;">Dashboard</span></button> <button class="nav-item" data-view="cart"><i data-lucide="shopping-cart"></i><span data-template-id="nav-cart" class="canva-text nav-label" style="color: rgb(248, 220, 230); font-weight: 500; font-style: normal; font-size: 16px;">Smart Cart</span></button> <button class="nav-item" data-view="products"><i data-lucide="package-search"></i><span data-template-id="nav-products" class="canva-text nav-label" style="color: rgb(248, 220, 230); font-weight: 500; font-style: normal; font-size: 16px;">Products</span></button> <button class="nav-item" data-view="iot"><i data-lucide="radio-tower"></i><span data-template-id="nav-iot" class="canva-text nav-label" style="color: rgb(248, 220, 230); font-weight: 500; font-style: normal; font-size: 16px;">IoT Monitoring</span></button> <button class="nav-item" data-view="assistant"><i data-lucide="bot"></i><span data-template-id="nav-assistant" class="canva-text nav-label" style="color: rgb(248, 220, 230); font-weight: 500; font-style: normal; font-size: 16px;">AI Assistant</span></button> <button class="nav-item" data-view="navigation"><i data-lucide="route"></i><span data-template-id="nav-navigation" class="canva-text nav-label" style="color: rgb(248, 220, 230); font-weight: 500; font-style: normal; font-size: 16px;">Navigation</span></button> <button class="nav-item" data-view="checkout"><i data-lucide="receipt-indian-rupee"></i><span data-template-id="nav-checkout" class="canva-text nav-label" style="color: rgb(248, 220, 230); font-weight: 500; font-style: normal; font-size: 16px;">Billing &amp; Checkout</span></button> <button class="nav-item" data-view="about"><i data-lucide="circle-help"></i><span data-template-id="nav-about" class="canva-text nav-label" style="color: rgb(248, 220, 230); font-weight: 500; font-style: normal; font-size: 16px;">About Project</span></button>
+    </nav><!-- User-provided IoT cart visual and supporting quotation. -->
+    <figure data-template-id="sidebar-image-frame" class="canva-card sidebar-image-card" style="background: rgb(255, 246, 217);"><img data-template-id="smart-cart-image" class="canva-image" loading="lazy" src="canva://MAHWGCd3Z5Q/1" alt="IoT smart shopping cart in a supermarket with a digital screen and shopping bags">
+     <figcaption data-template-id="smart-cart-caption" class="canva-text sidebar-caption" style="color: rgb(81, 51, 75); font-weight: 700; font-style: italic; font-size: 16px;">Smart shopping, smarter living.</figcaption>
+    </figure>
+    <div class="sidebar-bottom">
+     <span data-template-id="sidebar-note" class="canva-text" style="color: rgb(237, 200, 215); font-weight: 400; font-style: normal; font-size: 16px;">Smart shopping powered by AI, IoT, real-time intelligence, and automation.</span>
+    </div>
+   </aside>
+   <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+   <div class="main-area">
+    <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Open navigation"><i data-lucide="menu"></i></button> <button class="icon-btn" id="collapseSidebar" aria-label="Collapse sidebar"><i data-lucide="panel-left-close"></i></button>
+     <div data-template-id="topbar-label" class="canva-text top-title" style="color: rgb(162, 74, 105); font-weight: 700; font-style: normal; font-size: 16px;">Real-time retail intelligence</div>
+     <div class="top-status"><span class="status-chip"><span class="status-dot"></span><span id="connectionHeader">IoT Online</span></span> <span class="status-chip"><i data-lucide="battery-medium" style="width:14px"></i><span id="batteryHeader">86% Battery</span></span>
+     </div>
+    </header>
+    <main class="content">
+     <section class="view active" id="view-dashboard">
+      <div class="page-heading">
+       <div>
+        <div data-template-id="dashboard-eyebrow" class="canva-text tech-label" style="color: rgb(207, 59, 112); font-weight: 700; font-style: normal; font-size: 16px;">Command centre</div>
+        <h1 data-template-id="dashboard-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 32px;">Smart cart overview</h1>
+        <p data-template-id="dashboard-description" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">Monitor cart activity, product totals, navigation and IoT health in one view.</p>
+       </div><button class="btn btn-secondary" id="dashSimulation"><i data-lucide="pause"></i><span data-template-id="simulation-button-label" class="canva-text" style="color: rgb(141, 90, 0); font-weight: 700; font-style: normal; font-size: 16px;">Pause simulation</span></button>
+      </div>
+      <div class="grid-kpi">
+       <article class="card kpi">
+        <div class="kpi-icon">
+         <i data-lucide="shopping-basket"></i>
+        </div>
+        <div class="kpi-label">
+         Cart items
+        </div>
+        <div class="kpi-value" id="kpiItems">
+         0
+        </div>
+        <div class="kpi-mini">
+         Live cart count
+        </div>
+       </article>
+       <article class="card kpi">
+        <div class="kpi-icon">
+         <i data-lucide="indian-rupee"></i>
+        </div>
+        <div class="kpi-label">
+         Current bill
+        </div>
+        <div class="kpi-value" id="kpiBill">
+         ₹0
+        </div>
+        <div class="kpi-mini">
+         Includes GST estimate
+        </div>
+       </article>
+       <article class="card kpi">
+        <div class="kpi-icon">
+         <i data-lucide="circle-dot"></i>
+        </div>
+        <div class="kpi-label">
+         Cart state
+        </div>
+        <div class="kpi-value" id="kpiCartState">
+         Active
+        </div>
+        <div class="kpi-mini" id="kpiCartDetail">
+         Ready to shop
+        </div>
+       </article>
+       <article class="card kpi">
+        <div class="kpi-icon">
+         <i data-lucide="wifi"></i>
+        </div>
+        <div class="kpi-label">
+         IoT connection
+        </div>
+        <div class="kpi-value" id="kpiConnection">
+         Online
+        </div>
+        <div class="kpi-mini">
+         Secure telemetry
+        </div>
+       </article>
+       <article class="card kpi">
+        <div class="kpi-icon">
+         <i data-lucide="battery"></i>
+        </div>
+        <div class="kpi-label">
+         Battery level
+        </div>
+        <div class="kpi-value" id="kpiBattery">
+         86%
+        </div>
+        <div class="kpi-mini">
+         Estimated 3h 20m
+        </div>
+       </article>
+       <article class="card kpi">
+        <div class="kpi-icon">
+         <i data-lucide="shield-alert"></i>
+        </div>
+        <div class="kpi-label">
+         Obstacle sensor
+        </div>
+        <div class="kpi-value" id="kpiObstacle">
+         Clear
+        </div>
+        <div class="kpi-mini" id="kpiDistance">
+         2.4 m ahead
+        </div>
+       </article>
+      </div>
+      <div class="dashboard-grid">
+       <section class="card panel">
+        <div class="panel-title">
+         <h2 data-template-id="notification-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">Recent activity</h2><span class="tech-label" id="notificationCount">0 new</span>
+        </div>
+        <div id="notificationCenter"></div>
+       </section>
+       <section class="card panel">
+        <div class="panel-title">
+         <h2 data-template-id="sensor-summary-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">Compact sensor summary</h2><button class="icon-btn" data-goto="iot" aria-label="Open IoT monitoring"><i data-lucide="arrow-up-right"></i></button>
+        </div>
+        <div class="meter-row">
+         <div class="meter-top">
+          <span>Battery reserve</span><b id="batteryMeterLabel">86%</b>
+         </div>
+         <div class="meter-track">
+          <div class="meter-fill" id="batteryMeter" style="width:86%"></div>
+         </div>
+        </div>
+        <div class="meter-row">
+         <div class="meter-top">
+          <span>Obstacle clearance</span><b id="distanceMeterLabel">2.4 m</b>
+         </div>
+         <div class="meter-track">
+          <div class="meter-fill" id="distanceMeter" style="width:80%"></div>
+         </div>
+        </div>
+        <div class="sensor-summary">
+         <div class="mini-sensor">
+          <span>Navigation</span><b id="summaryNav">Path Clear</b>
+         </div>
+         <div class="mini-sensor">
+          <span>Cart motion</span><b id="summaryMotion">Stationary</b>
+         </div>
+        </div>
+       </section>
+      </div>
+     </section>
+     <section class="view" id="view-cart">
+      <div class="page-heading">
+       <div>
+        <div class="tech-label">
+         Live basket
+        </div>
+        <h1 data-template-id="cart-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 32px;">Your smart cart</h1>
+        <p data-template-id="cart-description" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">Adjust quantities or remove products. Totals update everywhere in real time.</p>
+       </div><button class="btn btn-secondary" data-goto="products"><i data-lucide="plus"></i><span data-template-id="cart-add-product-label" class="canva-text" style="color: rgb(141, 90, 0); font-weight: 700; font-style: normal; font-size: 16px;">Add products</span></button>
+      </div>
+      <div class="cart-layout">
+       <section class="card" id="cartList"></section>
+       <aside class="card summary-card" id="cartSummary"></aside>
+      </div>
+     </section>
+     <section class="view" id="view-products">
+      <div class="page-heading">
+       <div>
+        <div class="tech-label">
+         Catalogue
+        </div>
+        <h1 data-template-id="products-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 32px;">Product catalogue</h1>
+        <p data-template-id="products-description" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">Browse realistic retail products and add them directly to your connected cart.</p>
+       </div>
+      </div>
+      <div class="toolbar">
+       <div class="search-wrap">
+        <i data-lucide="search"></i><label class="sr-only" for="productSearch">Search products</label><input id="productSearch" class="field" type="search" placeholder="Search products, categories...">
+       </div><label class="sr-only" for="categoryFilter">Filter category</label><select id="categoryFilter" class="field select"><option value="All">All categories</option></select>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+     </section>
+     <section class="view" id="view-iot">
+      <div class="page-heading">
+       <div>
+        <div class="tech-label">
+         Embedded telemetry
+        </div>
+        <h1 data-template-id="iot-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 32px;">IoT monitoring</h1>
+        <p data-template-id="iot-description" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">Deterministic mock telemetry simulates sensors safely without requiring hardware.</p>
+       </div><button class="btn btn-primary" id="iotSimulation"><i data-lucide="play"></i><span id="iotSimulationText">Pause simulation</span></button>
+      </div>
+      <div class="telemetry-grid">
+       <article class="card telemetry-card">
+        <div class="tele-icon">
+         <i data-lucide="radar"></i>
+        </div><span>Ultrasonic sensor</span><b id="iotObstacle">Path clear</b>
+       </article>
+       <article class="card telemetry-card">
+        <div class="tele-icon">
+         <i data-lucide="ruler"></i>
+        </div><span>Nearest distance</span><b id="iotDistance">2.4 m</b>
+       </article>
+       <article class="card telemetry-card">
+        <div class="tele-icon">
+         <i data-lucide="navigation"></i>
+        </div><span>Movement status</span><b id="iotMovement">Stationary</b>
+       </article>
+       <article class="card telemetry-card">
+        <div class="tele-icon">
+         <i data-lucide="battery-charging"></i>
+        </div><span>Battery health</span><b id="iotBattery">86%</b>
+       </article>
+      </div>
+      <div class="telemetry-main">
+       <section class="card panel">
+        <div class="panel-title">
+         <h2 data-template-id="distance-card-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">Proximity sensor</h2><span class="status-chip" id="iotConnection"><span class="status-dot"></span>Connected</span>
+        </div>
+        <div class="distance-display">
+         <b id="distanceLarge">2.4</b><span>metres to nearest object</span>
+        </div>
+        <div class="meter-row">
+         <div class="meter-top">
+          <span>Battery charge</span><b id="iotBatteryLabel">86%</b>
+         </div>
+         <div class="meter-track">
+          <div class="meter-fill" id="iotBatteryBar" style="width:86%"></div>
+         </div>
+        </div>
+       </section>
+       <section class="card panel">
+        <div class="panel-title">
+         <h2 data-template-id="telemetry-log-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">Telemetry events</h2><span class="tech-label">Live stream</span>
+        </div>
+        <div class="log-list" id="telemetryLog"></div>
+       </section>
+      </div>
+     </section>
+     <section class="view" id="view-assistant">
+      <div class="page-heading">
+       <div>
+        <div class="tech-label">
+         Generative shopping support
+        </div>
+        <h1 data-template-id="assistant-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 32px;">Generative AI assistant</h1>
+        <p data-template-id="assistant-description" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">Ask cart-aware questions, request alternatives, or generate a better shopping list.</p>
+       </div>
+      </div>
+      <div class="chat-shell">
+       <section class="card chat-card">
+        <div class="chat-head">
+         <i data-lucide="sparkles"></i>
+         <div>
+          <b data-template-id="assistant-panel-title" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Nexus AI</b><small data-template-id="assistant-panel-subtitle" class="canva-text" style="color: rgb(255, 229, 238); font-weight: 400; font-style: normal; font-size: 16px;">Mock intelligence · no API key required</small>
+         </div>
+        </div>
+        <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+        <form class="chat-form" id="chatForm">
+         <label class="sr-only" for="chatInput">Message AI assistant</label><input id="chatInput" class="field" type="text" placeholder="Ask about your cart or shopping list..."><button class="btn btn-primary" type="submit" aria-label="Send message"><i data-lucide="send"></i></button>
+        </form>
+       </section>
+       <aside class="card panel">
+        <div class="panel-title">
+         <h2 data-template-id="prompt-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">Try a prompt</h2>
+        </div>
+        <div id="promptChips"></div>
+       </aside>
+      </div>
+     </section>
+     <section class="view" id="view-navigation">
+      <div class="page-heading">
+       <div>
+        <div class="tech-label">
+         Autonomous assistance
+        </div>
+        <h1 data-template-id="navigation-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 32px;">Smart navigation</h1>
+        <p data-template-id="navigation-description" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">Follow a simulated in-store route that reacts to the same live obstacle telemetry.</p>
+       </div><button class="btn btn-primary" id="navigationControl"><i data-lucide="navigation"></i><span id="navigationControlText">Start navigation</span></button>
+      </div>
+      <div class="card panel navigation-search">
+       <form class="navigation-search-form" id="navigationSearchForm">
+        <div class="navigation-search-input">
+         <i data-lucide="search"></i><label class="sr-only" for="navigationSearch">Search destination</label><input id="navigationSearch" class="field" type="search" autocomplete="off" placeholder="Search product, entry, or exit point">
+        </div>
+        <div class="navigation-search-actions">
+         <button class="btn btn-primary" type="submit"><i data-lucide="route"></i>Find route</button><button class="icon-btn" id="clearNavigationSearch" type="button" aria-label="Clear destination search"><i data-lucide="x"></i></button>
+        </div>
+       </form>
+       <div id="navigationSuggestions" class="navigation-suggestions" aria-live="polite"></div>
+       <div id="recentDestinations" class="recent-destinations"></div>
+      </div>
+      <div class="telemetry-main">
+       <section class="card route-area" aria-label="Simulated route to selected destination">
+        <div class="route-grid"></div>
+        <div class="route-line"></div>
+        <div class="map-node node-start">
+         <i data-lucide="store"></i>
+        </div>
+        <div class="map-node node-end">
+         <i data-lucide="flag"></i>
+        </div>
+        <div class="map-node node-cart" id="cartMarker">
+         <i data-lucide="shopping-cart"></i>
+        </div>
+        <div class="map-node node-obstacle" id="obstacleMarker">
+         <i data-lucide="triangle-alert"></i>
+        </div>
+       </section>
+       <section class="card panel">
+        <div class="panel-title">
+         <h2 data-template-id="route-status-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">Route status</h2><span class="status-chip" id="routeChip">Ready</span>
+        </div>
+        <div class="mini-sensor">
+         <span>Current movement</span><b id="navigationState">Path Clear</b>
+        </div>
+        <div class="mini-sensor" style="margin-top:12px">
+         <span>Obstacle distance</span><b id="navDistance">2.4 m</b>
+        </div>
+        <div class="mini-sensor" style="margin-top:12px">
+         <span>Route progress</span><b id="routeProgress">0%</b>
+        </div>
+        <div class="meter-track" style="margin-top:10px">
+         <div class="meter-fill" id="routeProgressBar" style="width:0%"></div>
+        </div>
+        <div class="route-details">
+         <strong id="navigationDestination">No destination selected</strong><span id="navigationRouteSteps">Search for a product, entry, or exit point to plan a route.</span>
+         <div id="navigationRouteAlert" class="route-alert" hidden=""></div>
+        </div>
+        <p id="navAlert" style="font-size:12px;color:#756d79;line-height:1.5;margin:18px 0 0">Start guided movement to simulate the cart route.</p>
+       </section>
+      </div>
+     </section>
+     <section class="view" id="view-checkout">
+      <div class="page-heading">
+       <div>
+        <div class="tech-label">
+         Demo checkout
+        </div>
+        <h1 data-template-id="checkout-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 32px;">Billing &amp; checkout</h1>
+        <p data-template-id="checkout-description" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">Review the itemized bill and complete this client-side checkout demonstration.</p>
+       </div>
+      </div>
+      <div id="checkoutContent" class="checkout-layout">
+       <section class="card panel">
+        <div class="panel-title">
+         <h2 data-template-id="checkout-form-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">Checkout details</h2>
+        </div>
+        <form id="checkoutForm">
+         <div class="form-grid">
+          <div class="form-group">
+           <label data-template-id="checkout-name-label" class="canva-text" for="customerName" style="color: rgb(117, 68, 90); font-weight: 700; font-style: normal; font-size: 16px;">Customer name</label><input id="customerName" class="field" type="text" placeholder="Your name">
+          </div>
+          <div class="form-group">
+           <label data-template-id="checkout-email-label" class="canva-text" for="customerEmail" style="color: rgb(117, 68, 90); font-weight: 700; font-style: normal; font-size: 16px;">Email address</label><input id="customerEmail" class="field" type="email" placeholder="name@example.com">
+          </div>
+          <div class="form-group full">
+           <label data-template-id="checkout-payment-label" class="canva-text" for="paymentMethod" style="color: rgb(117, 68, 90); font-weight: 700; font-style: normal; font-size: 16px;">Preferred payment method</label><select id="paymentMethod" class="field"><option>UPI / Digital wallet</option><option>Cash at counter</option><option>Credit / Debit card (demo)</option></select>
+          </div>
+         </div>
+         <div class="validation" id="checkoutValidation"></div><button type="submit" id="checkoutSubmit" class="btn btn-primary" style="margin-top:12px"><i data-lucide="lock-keyhole"></i><span data-template-id="checkout-submit-label" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Confirm demo checkout</span></button>
+        </form>
+       </section>
+       <aside class="card summary-card" id="checkoutSummary"></aside>
+      </div>
+      <section class="card checkout-success" id="checkoutSuccess">
+       <div class="success-mark">
+        <i data-lucide="check" style="width:34px;height:34px"></i>
+       </div>
+       <h2 data-template-id="confirmation-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">Checkout confirmation created</h2>
+       <p data-template-id="confirmation-description" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">Your cart has been confirmed for this demonstration. No payment has been processed.</p>
+       <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px">
+        <button class="btn btn-primary" id="continueShopping"><i data-lucide="shopping-bag"></i><span data-template-id="continue-shopping-label" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Continue shopping</span></button><button class="btn btn-secondary" id="resetDemo"><i data-lucide="rotate-ccw"></i><span data-template-id="reset-demo-label" class="canva-text" style="color: rgb(141, 90, 0); font-weight: 700; font-style: normal; font-size: 16px;">Reset demo</span></button>
+       </div>
+      </section>
+     </section>
+     <section class="view" id="view-about">
+      <div class="page-heading">
+       <div>
+        <div class="tech-label">
+         Project documentation
+        </div>
+        <h1 data-template-id="about-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 32px;">About the project</h1>
+        <p data-template-id="about-description" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">A standalone demonstrator for how AI and IoT can improve retail shopping experiences.</p>
+       </div>
+      </div>
+      <div class="about-grid">
+       <article class="card about-card">
+        <h2 data-template-id="objective-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">Objective</h2>
+        <p data-template-id="objective-copy" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">This project demonstrates a connected retail cart that combines live cart management, obstacle-aware navigation and AI shopping assistance in a single accessible dashboard.</p>
+       </article>
+       <article class="card about-card">
+        <h2 data-template-id="features-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">Key capabilities</h2>
+        <ul>
+         <li>Live cart, item totals and GST estimate</li>
+         <li>Deterministic obstacle and battery telemetry</li>
+         <li>Route-state visualization and controls</li>
+         <li>Context-aware mock assistant responses</li>
+        </ul>
+       </article>
+       <article class="card about-card">
+        <h2 data-template-id="architecture-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">Architecture &amp; mock data</h2>
+        <p data-template-id="architecture-copy" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">This standalone page centralizes product, cart, telemetry, notification and navigation state in browser JavaScript. The expanded grocery and retail records are realistic local mock data, allowing a reliable demonstration without a backend.</p>
+       </article>
+       <article class="card about-card">
+        <h2 data-template-id="ai-hook-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">Future AI integration hook</h2>
+        <p data-template-id="ai-hook-copy" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">The assistant currently uses a transparent local mock response service. Its dedicated mock service function can later be replaced by a secure server-side AI integration; API credentials must never be added to this page.</p>
+       </article>
+       <article class="card about-card">
+        <h2 data-template-id="simulation-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">IoT simulation</h2>
+        <p data-template-id="simulation-copy" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">A deterministic timed simulation updates battery, ultrasonic distance, movement and obstacle states. The Navigation and IoT views remain synchronized, making the experience predictable for live demos.</p>
+       </article>
+       <article class="card about-card">
+        <h2 data-template-id="run-title" class="canva-text" style="color: rgb(48, 36, 58); font-weight: 700; font-style: normal; font-size: 24px;">How to run locally</h2>
+        <p data-template-id="run-copy" class="canva-text" style="color: rgb(117, 109, 121); font-weight: 400; font-style: normal; font-size: 16px;">Open the generated HTML page in a modern browser. The app uses only browser-side JavaScript and CDN resources, so no installation, backend, hardware or environment variables are required.</p>
+       </article>
+      </div>
+     </section>
+    </main>
+   </div>
+  </div>
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <script>
+    // Expanded catalogue: original goods plus 40 realistic grocery, household, care, and accessory products.
+    const products = [
+      {id:1,name:"Farm Fresh Milk",category:"Dairy",price:64,stock:22,emoji:"🥛"},
+      {id:2,name:"Whole Wheat Bread",category:"Bakery",price:48,stock:18,emoji:"🍞"},
+      {id:3,name:"Organic Bananas",category:"Produce",price:52,stock:30,emoji:"🍌"},
+      {id:4,name:"Basmati Rice 1 kg",category:"Pantry",price:128,stock:15,emoji:"🍚"},
+      {id:5,name:"Free Range Eggs",category:"Dairy",price:96,stock:12,emoji:"🥚"},
+      {id:6,name:"Arabica Coffee",category:"Beverages",price:285,stock:16,emoji:"☕"},
+      {id:7,name:"Tomato Ketchup",category:"Pantry",price:89,stock:25,emoji:"🍅"},
+      {id:8,name:"Mineral Water 1L",category:"Beverages",price:25,stock:40,emoji:"💧"},
+      {id:9,name:"Potato Chips",category:"Snacks",price:40,stock:27,emoji:"🥔"},
+      {id:10,name:"Dishwash Liquid",category:"Home Care",price:115,stock:9,emoji:"🧴"},
+      {id:11,name:"Toor Dal 1 kg",category:"Pantry",price:154,stock:14,emoji:"🫘"},
+      {id:12,name:"Dark Chocolate",category:"Snacks",price:110,stock:19,emoji:"🍫"},
+      {id:13,name:"Red Apples 1 kg",category:"Produce",price:165,stock:26,emoji:"🍎"},
+      {id:14,name:"Baby Spinach",category:"Produce",price:48,stock:17,emoji:"🥬"},
+      {id:15,name:"Fresh Tomatoes 500 g",category:"Produce",price:38,stock:33,emoji:"🍅"},
+      {id:16,name:"Avocado",category:"Produce",price:89,stock:11,emoji:"🥑"},
+      {id:17,name:"Greek Yogurt",category:"Dairy",price:92,stock:20,emoji:"🥣"},
+      {id:18,name:"Salted Butter",category:"Dairy",price:145,stock:15,emoji:"🧈"},
+      {id:19,name:"Cheddar Cheese Slices",category:"Dairy",price:175,stock:18,emoji:"🧀"},
+      {id:20,name:"Croissant Pack",category:"Bakery",price:110,stock:13,emoji:"🥐"},
+      {id:21,name:"Multigrain Buns",category:"Bakery",price:62,stock:22,emoji:"🥯"},
+      {id:22,name:"Orange Juice",category:"Beverages",price:125,stock:24,emoji:"🍊"},
+      {id:23,name:"Green Tea Bags",category:"Beverages",price:160,stock:16,emoji:"🍵"},
+      {id:24,name:"Sparkling Lemon Soda",category:"Beverages",price:55,stock:29,emoji:"🥤"},
+      {id:25,name:"Olive Oil 500 ml",category:"Pantry",price:390,stock:12,emoji:"🫒"},
+      {id:26,name:"Peanut Butter",category:"Pantry",price:210,stock:20,emoji:"🥜"},
+      {id:27,name:"Wholegrain Oats",category:"Pantry",price:135,stock:27,emoji:"🌾"},
+      {id:28,name:"Masala Instant Noodles",category:"Pantry",price:72,stock:35,emoji:"🍜"},
+      {id:29,name:"Roasted Almonds",category:"Snacks",price:245,stock:17,emoji:"🌰"},
+      {id:30,name:"Butter Cookies",category:"Snacks",price:105,stock:21,emoji:"🍪"},
+      {id:31,name:"Fruit & Nut Bar",category:"Snacks",price:48,stock:38,emoji:"🍫"},
+      {id:32,name:"Laundry Detergent",category:"Home Care",price:299,stock:14,emoji:"🧺"},
+      {id:33,name:"Surface Cleaner",category:"Home Care",price:135,stock:19,emoji:"✨"},
+      {id:34,name:"Kitchen Paper Towels",category:"Home Care",price:99,stock:23,emoji:"🧻"},
+      {id:35,name:"Hand Wash Refill",category:"Personal Care",price:125,stock:22,emoji:"🧼"},
+      {id:36,name:"Herbal Shampoo",category:"Personal Care",price:220,stock:15,emoji:"🫧"},
+      {id:37,name:"Toothpaste Mint",category:"Personal Care",price:95,stock:28,emoji:"🪥"},
+      {id:38,name:"Body Lotion",category:"Personal Care",price:185,stock:16,emoji:"🧴"},
+      {id:39,name:"USB-C Charging Cable",category:"Electronics",price:249,stock:14,emoji:"🔌"},
+      {id:40,name:"Wireless Earbuds Case",category:"Electronics",price:799,stock:8,emoji:"🎧"},
+      {id:41,name:"AA Battery Pack",category:"Electronics",price:190,stock:26,emoji:"🔋"},
+      {id:42,name:"Phone Screen Wipes",category:"Electronics",price:75,stock:31,emoji:"📱"},
+      {id:43,name:"Mangoes 1 kg",category:"Produce",price:180,stock:19,emoji:"🥭"},
+      {id:44,name:"Paneer Cubes",category:"Dairy",price:130,stock:17,emoji:"🧀"},
+      {id:45,name:"Classic Hummus",category:"Snacks",price:150,stock:12,emoji:"🫓"},
+      {id:46,name:"Coconut Water",category:"Beverages",price:48,stock:34,emoji:"🥥"},
+      {id:47,name:"Black Pepper Grinder",category:"Pantry",price:118,stock:20,emoji:"🧂"},
+      {id:48,name:"Reusable Storage Bags",category:"Home Care",price:145,stock:18,emoji:"🛍️"},
+      {id:49,name:"Sunscreen SPF 50",category:"Personal Care",price:340,stock:13,emoji:"☀️"},
+      {id:50,name:"Bluetooth Tracker Tag",category:"Electronics",price:599,stock:10,emoji:"📍"},
+      {id:51,name:"Strawberry Jam",category:"Pantry",price:135,stock:18,emoji:"🍓"},
+      {id:52,name:"Trail Mix",category:"Snacks",price:155,stock:24,emoji:"🥜"}
+    ];
+
+    const state = {
+      cart:[{id:1,qty:1},{id:3,qty:2},{id:6,qty:1}],
+      telemetry:{battery:86,distance:2.4,connected:true,movement:"Stationary",obstacle:false,tick:0,running:true},
+      navigation:{active:false,progress:0,destination:null,recent:[]},
+      notifications:[],
+      logs:["07:51:00 · Cart controller initialized","07:51:02 · Ultrasonic array calibrated","07:51:05 · Secure IoT link established"]
+    };
+    const taxRate=.05;
+    const $=s=>document.querySelector(s);
+    const money=n=>"₹"+n.toFixed(2);
+    const cartDetails=()=>state.cart.map(line=>({...products.find(p=>p.id===line.id),qty:line.qty}));
+    const totals=()=>{const subtotal=cartDetails().reduce((sum,item)=>sum+item.price*item.qty,0),tax=subtotal*taxRate;return {subtotal,tax,total:subtotal+tax,items:state.cart.reduce((sum,item)=>sum+item.qty,0)}};
+    const iconRefresh=()=>lucide.createIcons();
+
+    function toast(title,text,type="info"){
+      const el=document.createElement("div");el.className="toast "+type;
+      el.innerHTML=`<i data-lucide="${type==="danger"?"triangle-alert":type==="success"?"circle-check":"bell"}"></i><p><strong>${title}</strong>${text}</p><button class="icon-btn" aria-label="Dismiss notification"><i data-lucide="x"></i></button>`;
+      el.querySelector("button").onclick=()=>el.remove();$("#toastStack").appendChild(el);iconRefresh();setTimeout(()=>el.remove(),5000);
+    }
+    function addNotification(title,text,type="info"){
+      state.notifications.unshift({id:Date.now()+Math.random(),title,text,type,time:"Just now"});state.notifications=state.notifications.slice(0,8);renderNotifications();toast(title,text,type);
+    }
+    function renderNotifications(){
+      $("#notificationCount").textContent=state.notifications.length+" new";
+      $("#notificationCenter").innerHTML=state.notifications.length?state.notifications.map(n=>`<div class="notification"><div class="notify-icon ${n.type==="warn"||n.type==="danger"?"warn":""}"><i data-lucide="${n.type==="danger"?"triangle-alert":n.type==="success"?"circle-check":"bell"}"></i></div><div style="flex:1"><strong>${n.title}</strong><small>${n.text} · ${n.time}</small></div><button class="icon-btn dismiss-notify" data-id="${n.id}" aria-label="Dismiss"><i data-lucide="x"></i></button></div>`).join(""):`<div class="empty-state"><i data-lucide="bell-off"></i><p>No notifications yet.</p></div>`;
+      $("#notificationCenter").querySelectorAll(".dismiss-notify").forEach(b=>b.onclick=()=>{state.notifications=state.notifications.filter(n=>n.id!=b.dataset.id);renderNotifications()});iconRefresh();
+    }
+    function renderDashboard(){
+      const t=totals(),x=state.telemetry;
+      $("#kpiItems").textContent=t.items;$("#kpiBill").textContent=money(t.total);$("#kpiCartState").textContent=t.items?"Active":"Idle";$("#kpiCartDetail").textContent=t.items?"Products synced":"Awaiting products";
+      $("#kpiConnection").textContent=x.connected?"Online":"Offline";$("#kpiBattery").textContent=x.battery+"%";$("#kpiObstacle").textContent=x.obstacle?"Alert":"Clear";$("#kpiDistance").textContent=x.distance.toFixed(1)+" m ahead";
+      $("#connectionHeader").textContent=x.connected?"IoT Online":"IoT Offline";$("#batteryHeader").textContent=x.battery+"% Battery";
+      $("#batteryMeterLabel").textContent=x.battery+"%";$("#batteryMeter").style.width=x.battery+"%";$("#distanceMeterLabel").textContent=x.distance.toFixed(1)+" m";$("#distanceMeter").style.width=Math.min(100,x.distance/3*100)+"%";
+      $("#summaryNav").textContent=x.obstacle?"Obstacle Detected":state.navigation.active?x.movement:"Path Clear";$("#summaryMotion").textContent=x.movement;
+    }
+    function renderCart(){
+      const d=cartDetails(),t=totals();
+      $("#cartList").innerHTML=d.length?d.map(item=>`<div class="cart-row"><div class="cart-product"><div class="cart-emoji">${item.emoji}</div><div><b>${item.name}</b><small>${item.category}</small></div></div><div class="cart-price"><b>${money(item.price)}</b></div><div class="quantity" aria-label="Quantity for ${item.name}"><button data-change="${item.id}" data-delta="-1" aria-label="Decrease ${item.name}">−</button><span>${item.qty}</span><button data-change="${item.id}" data-delta="1" aria-label="Increase ${item.name}">+</button></div><button class="icon-btn remove" data-remove="${item.id}" aria-label="Remove ${item.name}"><i data-lucide="trash-2"></i></button></div>`).join(""):`<div class="empty-state"><i data-lucide="shopping-cart"></i><h2>Your cart is empty</h2><p>Add products from the catalogue to begin your smart shopping trip.</p><button class="btn btn-primary" data-goto="products">Browse products</button></div>`;
+      $("#cartSummary").innerHTML=`<h2>Cart summary</h2><div class="summary-line"><span>Subtotal (${t.items} items)</span><b>${money(t.subtotal)}</b></div><div class="summary-line"><span>GST estimate (5%)</span><b>${money(t.tax)}</b></div><div class="summary-line summary-total"><span>Total</span><b>${money(t.total)}</b></div><button class="btn btn-primary" data-goto="checkout" ${!d.length?"disabled":""}><i data-lucide="arrow-right"></i>Proceed to checkout</button>`;
+      $("#cartList").querySelectorAll("[data-change]").forEach(b=>b.onclick=()=>changeQty(+b.dataset.change,+b.dataset.delta));$("#cartList").querySelectorAll("[data-remove]").forEach(b=>b.onclick=()=>removeItem(+b.dataset.remove));bindGoTos();iconRefresh();
+    }
+    function renderProducts(){
+      const query=$("#productSearch").value.toLowerCase(),category=$("#categoryFilter").value;
+      const list=products.filter(p=>(category==="All"||p.category===category)&&(p.name+" "+p.category).toLowerCase().includes(query));
+      $("#productGrid").innerHTML=list.length?list.map(p=>`<article class="card product-card"><div class="product-visual">${p.emoji}</div><div class="product-category">${p.category}</div><h3>${p.name}</h3><div class="product-stock">${p.stock} units currently available</div><div class="product-foot"><span class="price">${money(p.price)}</span><button class="btn btn-primary add-product" data-add="${p.id}"><i data-lucide="plus"></i>Add</button></div></article>`).join(""):`<div class="empty-state" style="grid-column:1/-1"><i data-lucide="search-x"></i><h2>No matching products</h2><p>Try a different search or category.</p></div>`;
+      $("#productGrid").querySelectorAll(".add-product").forEach(b=>b.onclick=()=>addToCart(+b.dataset.add));iconRefresh();
+    }
+    function addToCart(id){const line=state.cart.find(x=>x.id===id),p=products.find(x=>x.id===id);if(line)line.qty++;else state.cart.push({id,qty:1});addNotification("Added to smart cart",p.name+" is ready for checkout.","success");renderAll()}
+    function changeQty(id,delta){const line=state.cart.find(x=>x.id===id);if(!line)return;line.qty+=delta;if(line.qty<=0)removeItem(id);else renderAll()}
+    function removeItem(id){const p=products.find(x=>x.id===id);state.cart=state.cart.filter(x=>x.id!==id);addNotification("Removed from cart",p.name+" was removed.","warn");renderAll()}
+    function renderIoT(){
+      const x=state.telemetry;$("#iotObstacle").textContent=x.obstacle?"Obstacle detected":"Path clear";$("#iotDistance").textContent=x.distance.toFixed(1)+" m";$("#iotMovement").textContent=x.movement;$("#iotBattery").textContent=x.battery+"%";$("#distanceLarge").textContent=x.distance.toFixed(1);$("#iotBatteryLabel").textContent=x.battery+"%";$("#iotBatteryBar").style.width=x.battery+"%";
+      $("#iotConnection").innerHTML=`<span class="status-dot"></span>${x.connected?"Connected":"Offline"}`;$("#iotSimulationText").textContent=x.running?"Pause simulation":"Start simulation";$("#dashSimulation").innerHTML=`<i data-lucide="${x.running?"pause":"play"}"></i><span>${x.running?"Pause simulation":"Start simulation"}</span>`;$("#telemetryLog").innerHTML=state.logs.map(l=>`<div class="log-line">${l}</div>`).join("");iconRefresh();
+    }
+    const mallLocations=["Main Entrance","North Entrance","Food Court","Billing Counter","Customer Service","Parking Exit","Main Exit"];
+    const navigationChoices=()=>[...products.map(p=>({name:p.name,type:"Product",emoji:p.emoji})),...mallLocations.map(name=>({name,type:"Mall location",emoji:"⌖"}))];
+    function renderNavigationSearch(){
+      const q=$("#navigationSearch").value.trim().toLowerCase(),items=navigationChoices().filter(x=>!q||(x.name+" "+x.type).toLowerCase().includes(q)).slice(0,8);
+      $("#navigationSuggestions").innerHTML=items.map(x=>`<button type="button" class="destination-chip" data-destination="${x.name}">${x.emoji} ${x.name}<small> · ${x.type}</small></button>`).join("");
+      $("#navigationSuggestions").querySelectorAll("[data-destination]").forEach(b=>b.onclick=()=>selectDestination(b.dataset.destination));$("#recentDestinations").textContent=state.navigation.recent.length?"Recent destinations: "+state.navigation.recent.join(" · "):"Try a product, entrance, service point, or exit.";iconRefresh();
+    }
+    function selectDestination(name){const item=navigationChoices().find(x=>x.name===name);if(!item)return;state.navigation.destination=item;state.navigation.progress=0;state.navigation.active=true;state.telemetry.running=true;state.navigation.recent=[name,...state.navigation.recent.filter(x=>x!==name)].slice(0,4);$("#navigationSearch").value=name;renderNavigationSearch();renderAll();addNotification("Route found","Guidance set for "+name+".","success")}
+    function renderNavigation(){
+      const x=state.telemetry,n=state.navigation,movement=x.obstacle?"Obstacle Detected":n.active?x.movement:"Path Clear";$("#navigationState").textContent=movement;$("#navDistance").textContent=x.distance.toFixed(1)+" m";$("#routeProgress").textContent=Math.round(n.progress)+"%";$("#routeProgressBar").style.width=n.progress+"%";$("#routeChip").innerHTML=`<span class="status-dot"></span>${n.active?"Guided route":"Ready"}`;$("#navigationControlText").textContent=n.active?"Stop navigation":"Start navigation";
+      $("#navigationDestination").textContent=n.destination?n.destination.name:"No destination selected";$("#navigationRouteSteps").textContent=n.destination?(x.obstacle?"Alternate route available · rerouting around the obstacle.":`${Math.max(1,Math.round(2+(100-n.progress)/18))} route steps · ${n.destination.type} destination`):"Search for a product, entry, or exit point to plan a route.";
+      $("#navigationRouteAlert").hidden=!x.obstacle;$("#navigationRouteAlert").textContent=x.obstacle?"Obstacle detected. Alternate route engaged; your destination search remains active.":"";$("#navAlert").textContent=x.obstacle?"Obstacle ahead — cart movement is paused until the route is clear.":n.progress>=100?"Destination reached.":n.active?"Moving forward on the simulated route.":"Start guided movement to simulate the cart route.";
+      $("#obstacleMarker").classList.toggle("show",x.obstacle);$("#cartMarker").style.left=(20+n.progress*.52)+"%";$("#cartMarker").style.top=(28+n.progress*.32)+"%";
+    }
+    function renderCheckout(){
+      const d=cartDetails(),t=totals();$("#checkoutSummary").innerHTML=`<h2>Itemized bill</h2>${d.length?d.map(i=>`<div class="summary-line"><span>${i.name} × ${i.qty}</span><b>${money(i.price*i.qty)}</b></div>`).join(""):`<div class="summary-line"><span>Your cart is empty</span></div>`}<div class="summary-line"><span>Subtotal</span><b>${money(t.subtotal)}</b></div><div class="summary-line"><span>GST (5%)</span><b>${money(t.tax)}</b></div><div class="summary-line summary-total"><span>Final total</span><b>${money(t.total)}</b></div>`;$("#checkoutSubmit").disabled=!d.length;
+    }
+    function renderAll(){renderDashboard();renderCart();renderProducts();renderIoT();renderNavigation();renderCheckout()}
+    function simulationTick(){
+      if(!state.telemetry.running)return;const x=state.telemetry;x.tick++;x.battery=Math.max(18,86-Math.floor(x.tick/8));x.distance=[2.4,2.1,1.7,.62,.48,1.3,2.7,2.2][x.tick%8];x.obstacle=x.distance<.8;
+      if(state.navigation.active){x.movement=x.obstacle?"Paused for obstacle":x.tick%5===0?"Turning Left":"Moving Forward";if(!x.obstacle)state.navigation.progress=(state.navigation.progress+5)%101}else x.movement=x.obstacle?"Safety stop":"Stationary";
+      state.logs.unshift(new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit",second:"2-digit"})+" · "+(x.obstacle?"Obstacle sensor warning: safe stop":"Telemetry received · distance "+x.distance.toFixed(1)+"m"));state.logs=state.logs.slice(0,10);
+      if(x.obstacle&&x.tick%8===3)addNotification("Obstacle detected","Object is "+x.distance.toFixed(1)+" m ahead. Cart safety stop engaged.","danger");if(x.battery===20)addNotification("Low battery","Battery is at 20%. Please return cart to a charging bay.","warn");renderDashboard();renderIoT();renderNavigation();
+    }
+    function appendMessage(text,kind){const el=document.createElement("div");el.className="message "+kind;el.textContent=text;$("#chatMessages").appendChild(el);$("#chatMessages").scrollTop=$("#chatMessages").scrollHeight}
+    function mockAI(input){
+      const q=input.toLowerCase(),d=cartDetails(),names=d.map(x=>x.name).join(", "),t=totals();
+      if(q.includes("bill")||q.includes("total"))return `Your current basket has ${t.items} item${t.items!==1?"s":""}. Products total ${money(t.subtotal)}, estimated GST is ${money(t.tax)}, and the final total is ${money(t.total)}.`;
+      if(q.includes("alternative")||q.includes("replace"))return "For a practical swap, try Multigrain Buns instead of bread, Coconut Water as a lighter beverage, or Roasted Almonds for a more filling snack. All are in stock.";
+      if(q.includes("list")||q.includes("shopping"))return `A balanced shopping list could include Farm Fresh Milk, Organic Bananas, Whole Wheat Bread, Baby Spinach, Toor Dal, and Mineral Water. Your current cart contains: ${names||"no products yet"}.`;
+      if(q.includes("recommend")||q.includes("suggest"))return d.some(x=>x.category==="Dairy")?"Since you have dairy in your cart, Whole Wheat Bread, Organic Bananas, and Strawberry Jam make a practical breakfast combination.":"Start with Organic Bananas, Whole Wheat Bread, Farm Fresh Milk, and Greek Yogurt for a quick breakfast basket.";
+      const found=products.find(p=>q.includes(p.name.toLowerCase()));if(found)return `${found.name} is in the ${found.category} category, priced at ${money(found.price)}, with ${found.stock} units currently available.`;
+      if(q.includes("cart"))return names?`Your cart currently includes ${names}. I can suggest complementary products, explain the bill, or build a shopping list around it.`:"Your cart is empty. Browse Products to add groceries, then ask me for personalized suggestions.";
+      return "I can explain your bill, recommend complementary products, suggest alternatives, check catalogue items, or create a shopping list from your cart.";
+    }
+    function sendMessage(text){if(!text.trim())return;appendMessage(text,"user");$("#chatInput").value="";setTimeout(()=>appendMessage(mockAI(text),"ai"),350)}
+    function bindGoTos(){document.querySelectorAll("[data-goto]").forEach(b=>b.onclick=()=>showView(b.dataset.goto))}
+    function showView(name){document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id==="view-"+name));document.querySelectorAll(".nav-item").forEach(n=>n.classList.toggle("active",n.dataset.view===name));$("#sidebar").classList.remove("open");$("#sidebarBackdrop").classList.remove("show");window.scrollTo({top:0,behavior:"smooth"})}
+
+    document.querySelectorAll(".nav-item").forEach(n=>n.onclick=()=>showView(n.dataset.view));
+    $("#mobileMenu").onclick=()=>{$("#sidebar").classList.add("open");$("#sidebarBackdrop").classList.add("show")};
+    $("#sidebarBackdrop").onclick=()=>{$("#sidebar").classList.remove("open");$("#sidebarBackdrop").classList.remove("show")};
+    $("#collapseSidebar").onclick=()=>$("#sidebar").classList.toggle("is-collapsed");
+    $("#productSearch").oninput=renderProducts;$("#categoryFilter").onchange=renderProducts;
+    $("#iotSimulation").onclick=()=>{state.telemetry.running=!state.telemetry.running;renderIoT()};
+    $("#dashSimulation").onclick=()=>{state.telemetry.running=!state.telemetry.running;renderIoT()};
+    $("#navigationControl").onclick=()=>{state.navigation.active=!state.navigation.active;if(state.navigation.active)state.telemetry.running=true;addNotification(state.navigation.active?"Navigation started":"Navigation stopped",state.navigation.active?"Guided route simulation is active.":"Cart is now stationary.","info");renderAll()};
+    $("#chatForm").addEventListener("submit",e=>{e.preventDefault();sendMessage($("#chatInput").value)});
+    $("#navigationSearchForm").addEventListener("submit",e=>{e.preventDefault();const value=$("#navigationSearch").value.trim().toLowerCase(),match=navigationChoices().find(x=>x.name.toLowerCase()===value)||navigationChoices().find(x=>x.name.toLowerCase().includes(value));if(match)selectDestination(match.name);else addNotification("Destination not found","Try a product, entrance, service point, or exit.","warn")});
+    $("#navigationSearch").oninput=renderNavigationSearch;
+    $("#clearNavigationSearch").onclick=()=>{$("#navigationSearch").value="";state.navigation.destination=null;state.navigation.active=false;renderNavigationSearch();renderNavigation()};
+    $("#checkoutForm").addEventListener("submit",e=>{e.preventDefault();const name=$("#customerName").value.trim(),email=$("#customerEmail").value.trim();if(!name||!/.+@.+\..+/.test(email)){$("#checkoutValidation").textContent="Please enter your name and a valid email address.";return}$("#checkoutValidation").textContent="";$("#checkoutContent").style.display="none";$("#checkoutSuccess").classList.add("show");addNotification("Checkout confirmed","Demo order prepared for "+name+". No payment was processed.","success")});
+    $("#continueShopping").onclick=()=>{state.cart=[];$("#checkoutSuccess").classList.remove("show");$("#checkoutContent").style.display="grid";showView("products");renderAll()};
+    $("#resetDemo").onclick=()=>{state.cart=[];$("#checkoutSuccess").classList.remove("show");$("#checkoutContent").style.display="grid";$("#checkoutForm").reset();renderAll()};
+    const categories=[...new Set(products.map(p=>p.category))];$("#categoryFilter").innerHTML='<option value="All">All categories</option>'+categories.map(c=>`<option value="${c}">${c}</option>`).join("");
+    $("#promptChips").innerHTML=["Recommend products for my cart","Explain my current bill","Create a healthy shopping list","Suggest alternatives"].map(p=>`<button class="prompt-chip">${p}</button>`).join("");
+    $("#promptChips").querySelectorAll("button").forEach(b=>b.onclick=()=>sendMessage(b.textContent));
+    addNotification("Smart Cart ready","IoT telemetry and mock AI assistant are connected.","success");appendMessage("Hello! I am your Smart Cart Assistant. Ask for cart suggestions, product alternatives, a shopping list, catalogue details, or a bill explanation.","ai");
+    bindGoTos();renderAll();renderNavigationSearch();iconRefresh();setInterval(simulationTick,2500);
+  </script>
+ 
+</body></html>
